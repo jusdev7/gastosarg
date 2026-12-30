@@ -1,0 +1,6 @@
+# Dados financeiros nunca entram no repositório, que é público.
+*.pdf
+*.csv
+*.json
+!lojas.exemplo.json
+__pycache__/
